@@ -1,0 +1,3 @@
+MyTrainingNote wiki!
+
+[[Требования]]
